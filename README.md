@@ -85,6 +85,14 @@ If you discover a problem or have an idea for improving TrackAnalyzer, please op
 
 ---
 
+## Acknowledgements
+
+TrackAnalyzer was designed and developed by Jerry Thomas with the assistance of OpenAI Codex and Anthropic Claude Code.
+
+Codex and Claude Code contributed to software development, code optimization, debugging, documentation, and implementation of application features.
+
+---
+
 ## License
 
 Copyright © 2026 Jerry Thomas.
