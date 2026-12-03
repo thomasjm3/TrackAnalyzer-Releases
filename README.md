@@ -1,46 +1,100 @@
 # TrackAnalyzer
 
-**TrackAnalyzer** is a native macOS application for hikers, backpackers, climbers, and outdoor enthusiasts who want to analyze GPS tracks in greater detail than is available in many mapping applications.
+**TrackAnalyzer** is a native macOS application for hikers, backpackers, mountaineers, and outdoor enthusiasts who want to analyze, edit, compare, and organize GPS tracks in greater detail than is available in many mapping applications.
 
-TrackAnalyzer imports GPX track files and calculates detailed statistics.  Map points can be edited on the main map and elevation can be edited directly from the Elevation Plot.
+Import recorded activities, explore routes on interactive maps, correct GPS and elevation data, create new routes and waypoints, and compare detailed performance statistics — all within a single application.
+
+[Download TrackAnalyzer](../../releases/latest)
 
 ---
 
 ## Features
 
-### 📍 GPX Track Analysis
-- Import GPX track files from GPS devices and mapping applications.
-- View and edit your track on an interactive map.
-- Display and edit an elevation profile.
-- Change how elevation data is smoothed.
+### 📍 GPX Import and Export
 
-### 📈 Detailed Statistics
-TrackAnalyzer calculates a variety of statistics, including:
+- Import GPX 1.1 files from GPS devices, watches, hiking apps, and mapping applications.
+- Import one or more files, including files containing multiple tracks or waypoints.
+- Transfer data using the Garmin transfer tools with compatible connected devices.
+- Export individual or multiple selected tracks and waypoints to a GPX file, including the latest edits.
 
-- Total distance
-- Total ascent
-- Total descent
-- Maximum and minimum elevation
-- Moving time
-- Stopped time
-- Average moving speed
-- Average overall speed
-- Ascent distance
-- Descent distance
-- Ascent time
-- Descent time
-- Summit time
-- Ascent and descent pace
+### 🗺️ Interactive Maps
 
-### 🖥 Native macOS Application
+- Choose from five map styles: Standard, Hybrid satellite, Hybrid 3D terrain, USGS Topo, and USGS Contours.
+- Pan, zoom, and rotate the map, or adjust the viewing angle in Hybrid 3D mode.
+- Select tracks directly on the map or from the sidebar.
+- Show or hide waypoints and customize track colors and solid or dashed line styles.
+- Use Hike Clusters to group nearby hike starting locations and explore large track collections geographically.
 
-TrackAnalyzer is designed specifically for macOS using Apple's native technologies to provide a clean, responsive interface.
+### 📈 Detailed Track Statistics
+
+- Total distance and elapsed time.
+- Gross elevation gain, gross elevation loss, net elevation gain, and maximum and minimum elevation.
+- Moving time, stopped time, average moving speed, and average overall speed.
+- Statistics for an entire track or a selected segment.
+
+### ⛰️ Mountaineering Mode
+
+Designed specifically for summit-oriented hikes and climbs:
+
+- Automatically identify the summit or manually designate a different summit point.
+- Calculate separate ascent and descent statistics, including distance, time, and pace.
+- Calculate summit break time using an adjustable summit radius.
+
+### 📊 Elevation Profile and GPS Data Table
+
+- View an interactive elevation profile with zoom, pan, and point or segment selection.
+- Display speed or steepness overlays with independently adjustable smoothing.
+- Inspect individual GPS points in a detailed table, including coordinates, date, time, leg distance, leg time, speed, elevation, and compass bearing.
+- Synchronize point and segment selections across the map, Elevation Plot, and GPS Data Table.
+
+### ✏️ Track Editing and Processing Tools
+
+- Drag individual GPS points on the map to correct their locations.
+- Drag points vertically on the Elevation Plot to correct their elevations.
+- Select, analyze, or delete individual points and contiguous track segments, with undo support for edits.
+- Join multiple tracks into a new track while retaining the originals.
+- Invert a track to reverse its direction. Original timestamps are retained, so timing-related statistics may no longer be appropriate.
+- Reduce track points by minimum time interval, minimum distance, maximum point count, or automatic deviation using the Douglas-Peucker algorithm. Preview the resulting point count, distance, and elevation gain before applying changes.
+
+### 📐 Elevation Smoothing and DEM Correction
+
+- Choose from Moving Average, Savitzky-Golay, Gaussian, and Digital Elevation Model (DEM) correction methods.
+- Adjust smoothing windows and elevation and moving-speed thresholds to control how statistics are calculated.
+- Apply track-specific elevation smoothing settings without changing the defaults for other tracks.
+- Replace recorded elevations for an entire track or selected points or segments with terrain elevations from the selected online DEM provider.
+
+### 🧭 Create Waypoints and Routes
+
+- Create standalone waypoints by entering coordinates or selecting locations on the map.
+- Customize waypoint names, icons, and marker colors.
+- Draw new routes by adding points directly on the map, with automatic DEM elevation retrieval.
+- Save created routes as regular tracks for analysis, editing, comparison, and GPX export.
+
+### 🗂️ Track Organization and Database Management
+
+- Store tracks and waypoints in macOS database packages with the `.trackdb` extension, which Finder displays as a single document.
+- Create and switch between multiple databases, or open a database directly from Finder.
+- Convert older TrackAnalyzer database folders to the package format while preserving their contents.
+- Search by track or waypoint name; sort by name, date, distance, time, elevation gain, or maximum elevation.
+- Filter the sidebar by name, date, distance, time, elevation gain, waypoint name, or track appearance.
+- Rename, duplicate, delete, and customize tracks and edit their recorded dates.
+- Check the sidebar for errors, restore selected tracks, or rebuild database metrics and coordinate caches from stored GPX files.
+
+### 🖨️ Comparison Reports and Printing
+
+- Compare detailed statistics for two or more tracks side by side, with highest and lowest values highlighted where appropriate.
+- Print landscape summaries of selected tracks, including name, date, distance, elapsed time, elevation gain, and maximum elevation.
+- Print comparison reports or save either type of report as a PDF using the macOS print panel.
+
+### 🖥️ Native macOS Application
+
+TrackAnalyzer is designed specifically for macOS using Apple's native technologies to provide a clean, responsive interface, with a built-in offline User Guide.
 
 ---
 
 ## Installation
 
-1. Download the latest **TrackAnalyzer.dmg** from the **Releases** page.
+1. Download the latest **TrackAnalyzer.dmg** from the [**Releases** page](../../releases).
 2. Open the downloaded DMG file.
 3. Drag **TrackAnalyzer** into the **Applications** folder.
 4. Launch TrackAnalyzer from your Applications folder.
@@ -56,16 +110,29 @@ The application is digitally signed with an Apple Developer ID and notarized by 
 
 ---
 
+## Getting Started
+
+1. Import a GPX file from your Mac or a compatible connected device.
+2. Select a track in the sidebar or on the main map.
+3. Open Track Statistics, Elevation Plot, or GPS Data Table to explore the track.
+4. Use the editing and processing tools to refine the track or select multiple tracks for a Comparison Report.
+
+For detailed instructions, open the built-in TrackAnalyzer User Guide from the application's Help menu.
+
+**Data considerations:** GPX files with timestamps and elevation data provide the most complete analysis. Tracks without timestamps can still be analyzed for distance, shape, and elevation when available, but timing and speed statistics may be limited. Online DEM services require internet access, and modeled terrain elevations may differ from recorded GPS or barometric elevations.
+
+---
+
 ## Screenshots
 
 Main Map Window showing a selected track in Mountaineering Mode.
-<img width="1398" height="874" alt="Screenshot 2026-07-05 at 11 46 21 AM" src="https://github.com/user-attachments/assets/f1eaa912-0e7d-48e6-ad7e-de9996fffed7" />
+<img width="1398" height="874" alt="TrackAnalyzer main map in Mountaineering Mode" src="https://github.com/user-attachments/assets/f1eaa912-0e7d-48e6-ad7e-de9996fffed7" />
 
 Elevation Plot showing a selected data point and smoothing curve.  Drag the point to change the elevation of that point.
-<img width="1090" height="671" alt="Screenshot 2026-07-05 at 11 56 30 AM" src="https://github.com/user-attachments/assets/b3f98cc4-7dc8-4fa1-bf3a-0e5c2c2a8cc6" />
+<img width="1090" height="671" alt="TrackAnalyzer Elevation Plot with selected point and smoothing curve" src="https://github.com/user-attachments/assets/b3f98cc4-7dc8-4fa1-bf3a-0e5c2c2a8cc6" />
 
 Click on a point on the Main Map and drag to change a location.
-<img width="1354" height="815" alt="Screenshot 2026-07-05 at 12 05 48 PM" src="https://github.com/user-attachments/assets/3a5fa1a9-d576-4f91-9ffc-42e97c312d24" />
+<img width="1354" height="815" alt="Editing a GPS track point on the TrackAnalyzer main map" src="https://github.com/user-attachments/assets/3a5fa1a9-d576-4f91-9ffc-42e97c312d24" />
 
 ---
 
