@@ -12,7 +12,7 @@ Import recorded activities, explore routes on interactive maps, correct GPS and 
 
 ### 📍 GPX Import and Export
 
-- Import GPX 1.1 files from GPS devices, watches, hiking apps, and mapping applications.
+- Import GPX 1.1, KML or GeoJSON files from GPS devices, watches, hiking apps, and mapping applications.
 - Import one or more files, including files containing multiple tracks or waypoints.
 - Transfer data using the Garmin transfer tools with compatible connected devices.
 - Export individual or multiple selected tracks and waypoints to a GPX file, including the latest edits.
@@ -112,7 +112,7 @@ The application is digitally signed with an Apple Developer ID and notarized by 
 
 ## Getting Started
 
-1. Import a GPX file from your Mac or a compatible connected device.
+1. Import a GPX, XML or GeoJSON file from your Mac or a compatible connected device.
 2. Select a track in the sidebar or on the main map.
 3. Open Track Statistics, Elevation Plot, or GPS Data Table to explore the track.
 4. Use the editing and processing tools to refine the track or select multiple tracks for a Comparison Report.
