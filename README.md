@@ -6,6 +6,8 @@ Import recorded activities, explore routes on interactive maps, correct GPS and 
 
 [Download TrackAnalyzer](../../releases/latest)
 
+[View TrackAnalyzer User Guide](https://thomasjm3.github.io/TrackAnalyzer-User-Guide)
+
 ---
 
 ## Features
