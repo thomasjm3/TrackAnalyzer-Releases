@@ -1,8 +1,10 @@
 # TrackAnalyzer
 
-**TrackAnalyzer** is a native macOS application for hikers, backpackers, mountaineers, and outdoor enthusiasts who want to analyze, edit, compare, and organize GPS tracks in greater detail than is available in many mapping applications.
+**TrackAnalyzer** is a native macOS application for hikers, backpackers, mountaineers, and outdoor enthusiasts who want to store, analyze, edit, compare, and organize GPS tracks in greater detail than is available in many mapping applications.
 
 Import recorded activities, explore routes on interactive maps, correct GPS and elevation data, create new routes and waypoints, and compare detailed performance statistics — all within a single application.
+
+TrackAnalyzer is designed to store thousands of tracks and waypoints in a database.  You can view and search through tracks based on various criteria such as name, date, length, duration, elevation gain, maximum elevation, etc.
 
 [Download TrackAnalyzer](../../releases/latest)
 
