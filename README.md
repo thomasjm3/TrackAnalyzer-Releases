@@ -4,7 +4,7 @@
 
 Import recorded activities, explore routes on interactive maps, correct GPS and elevation data, create new routes and waypoints, and compare detailed performance statistics — all within a single application.
 
-TrackAnalyzer is designed to store thousands of tracks and waypoints in a database.  You can view and search through tracks based on various criteria such as name, date, length, duration, elevation gain, maximum elevation, etc.
+TrackAnalyzer is designed to store thousands of tracks and waypoints in a database.  You can view and search through tracks based on various criteria such as name, date, length, duration, elevation gain, maximum elevation and location.
 
 [Download TrackAnalyzer](../../releases/latest)
 
